@@ -103,7 +103,7 @@ class EnclosureHeaterCommandPlugin(octoprint.plugin.StartupPlugin,
                 "displayVersion": self._plugin_version,
                 "type": "github_release",
                 "user": "gregwschroeder",
-                "repo": "https://github.com/gregwschroeder/OctoPrint-EnclosureHeaterCommand",
+                "repo": "OctoPrint-EnclosureHeaterCommand",
                 "current": self._plugin_version,
                 "pip": "https://github.com/gregwschroeder/OctoPrint-EnclosureHeaterCommand/archive/{target_version}.zip"
             }
