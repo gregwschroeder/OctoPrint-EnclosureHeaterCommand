@@ -15,6 +15,8 @@ Supported commands:
 
 - `@ENCLOSUREHEATER-SET <json-data>`  
   → Sends the provided JSON payload
+  
+Also queries the REST API to set the chamber temperature for Octoprint
 
 The API endpoint is fixed by default but can be changed in the plugin settings if needed.
 # OctoPrint-EnclosureHeaterCommand

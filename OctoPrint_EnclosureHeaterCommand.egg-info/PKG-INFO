@@ -1,6 +1,6 @@
-Metadata-Version: 2.1
+Metadata-Version: 2.2
 Name: OctoPrint-EnclosureHeaterCommand
-Version: 0.1.9
+Version: 0.1.12
 Summary: OctoPrint plugin to process custom enclosure heater commands and send JSON API requests.
 Home-page: https://github.com/gregwschroeder/OctoPrint-EnclosureHeaterCommand
 Author: Greg Schroeder
@@ -11,6 +11,17 @@ Classifier: License :: OSI Approved :: GNU Affero General Public License v3 (AGP
 Classifier: Programming Language :: Python :: 2
 Classifier: Programming Language :: Python :: 3
 Description-Content-Type: text/markdown
+Requires-Dist: OctoPrint>=1.4.0
+Requires-Dist: requests
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: home-page
+Dynamic: license
+Dynamic: requires-dist
+Dynamic: summary
 
 # OctoPrint-EnclosureHeaterCommand
 
@@ -29,6 +40,8 @@ Supported commands:
 
 - `@ENCLOSUREHEATER-SET <json-data>`  
   → Sends the provided JSON payload
+  
+Also queries the REST API to set the chamber temperature for Octoprint
 
 The API endpoint is fixed by default but can be changed in the plugin settings if needed.
 # OctoPrint-EnclosureHeaterCommand

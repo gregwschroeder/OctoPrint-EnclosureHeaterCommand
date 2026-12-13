@@ -1,5 +1,6 @@
 MANIFEST.in
 README.md
+setup.cfg
 setup.py
 OctoPrint_EnclosureHeaterCommand.egg-info/PKG-INFO
 OctoPrint_EnclosureHeaterCommand.egg-info/SOURCES.txt
